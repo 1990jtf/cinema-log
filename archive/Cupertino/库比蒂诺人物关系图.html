@@ -4,7 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="../../favicon.svg">
+<link rel="stylesheet" href="../../assets/archive.css">
 <title>库比蒂诺人物关系图 · Cupertino S1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,7 +45,7 @@
   .wrap{max-width:1240px;margin:0 auto;padding:0 18px 64px}
 
   /* ---------- 明暗切换 ---------- */
-  .theme-btn{position:fixed;top:14px;right:14px;z-index:120;width:44px;height:44px;min-height:44px;border-radius:50%;
+  .theme-btn{position:fixed;top:74px;right:14px;z-index:120;width:44px;height:44px;min-height:44px;border-radius:50%;
     display:inline-flex;align-items:center;justify-content:center;
     background:color-mix(in srgb,var(--panel) 82%,transparent);border:1px solid var(--line2);color:var(--ink);
     backdrop-filter:blur(8px);box-shadow:var(--shadow);padding:0}
@@ -239,8 +240,21 @@
   }
   @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="../../assets/archive-wide.css" media="(min-width: 1280px)">
 </head>
 <body>
+
+<nav class="archive-nav" aria-label="观影日志导航">
+  <div class="archive-nav-inner">
+    <a class="archive-brand" href="../../" aria-label="观影日志首页">
+      <img src="../../favicon.svg" width="32" height="32" alt="">
+      <span lang="en">Cinema Log</span>
+    </a>
+    <div class="archive-nav-links">
+      <a href="../../#catalog"><span aria-hidden="true">←</span> 剧集目录</a>
+    </div>
+  </div>
+</nav>
 
 <button class="theme-btn" id="themeBtn" aria-label="切换深色 / 浅色">
   <svg class="ic-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13.2A8.5 8.5 0 1 1 10.8 4 6.8 6.8 0 0 0 20 13.2z"/></svg>
