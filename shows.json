@@ -266,5 +266,21 @@
       "西部"
     ],
     "status": "已完结"
+  },
+  {
+    "added": "2026-11-28",
+    "characters": 22,
+    "desc": "被科技公司开除的两位律师合开律所，接下 AI 的案子：有自我意识的 Bo 想起诉自己的创造者。",
+    "html_file": "库比蒂诺人物关系图.html",
+    "id": "Cupertino",
+    "platform": "Paramount+",
+    "png_file": "cupertino-relationship.png",
+    "seasons": "已播 1 季",
+    "text_file": "cupertino-relationship-text.md",
+    "title_cn": "库比蒂诺",
+    "title_en": "Cupertino",
+    "years": "2026–",
+    "genres": [],
+    "status": "追更中"
   }
 ]
