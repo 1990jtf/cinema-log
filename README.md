@@ -6,7 +6,7 @@
 
 | 📺 剧集 | 👥 人物 | 🗓️ 跨度 |
 | --- | --- | --- |
-| **14 部** | **334 位** | 2011–2026 |
+| **15 部** | **358 位** | 2011–2026 |
 
 ---
 
@@ -28,6 +28,7 @@
 | <img src="cover/silo.jpg" width="54" alt="末日地堡"> | **末日地堡** · Silo<br>★ 7.8 | Apple TV+ | 2023– | 已播 3 季 · 追更中 | 38 | [网页版](archive/Silo/%E6%9C%AB%E6%97%A5%E5%9C%B0%E5%A0%A1%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE.html) · [长图](archive/Silo/silo-relationship.png) · [文字版](archive/Silo/silo-relationship-text.md) |
 | <img src="cover/westworld.jpg" width="54" alt="西部世界"> | **西部世界** · Westworld<br>★ 8.9 | HBO | 2016–2022 | 4 季 · 已完结 | 25 | [网页版](archive/Westworld/%E8%A5%BF%E9%83%A8%E4%B8%96%E7%95%8C%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE.html) · [长图](archive/Westworld/westworld-relationship.png) · [文字版](archive/Westworld/westworld-relationship-text.md) |
 | <img src="cover/cupertino.jpg" width="54" alt="库比蒂诺"> | **库比蒂诺** · Cupertino<br>★ — | Paramount+ | 2026– | 已播 1 季 · 追更中 | 22 | [网页版](archive/Cupertino/%E5%BA%93%E6%AF%94%E8%92%82%E8%AF%BA%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE.html) · [长图](archive/Cupertino/cupertino-relationship.png) · [文字版](archive/Cupertino/cupertino-relationship-text.md) |
+| <img src="cover/12-12-12.jpg" width="54" alt="12 12 12"> | **12 12 12** · 12 12 12<br>★ — | Apple TV+ | 2026 | 1 季 · 已完结 | 24 | [网页版](archive/12-12-12/12-12-12%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE.html) · [长图](archive/12-12-12/12-12-12-relationship.png) · [文字版](archive/12-12-12/12-12-12-relationship-text.md) |
 
 > 豆瓣评分为第一季评分（豆瓣按季打分，无整部剧总分）。
 
@@ -49,6 +50,7 @@
 - **末日地堡**（剧情 / 科幻） — 144 层地下地堡，朱丽叶追查真相、当上市长，S3 前传线揭开地堡起源与 1 号地堡之谜。
 - **西部世界**（剧情 / 科幻 / 西部） — 仿生接待员在西部主题乐园反复扮演同一角色，直到被抹掉的记忆开始回来。
 - **库比蒂诺**（） — 被科技公司开除的两位律师合开律所，接下 AI 的案子：有自我意识的 Bo 想起诉自己的创造者。
+- **12 12 12**（） — 苏黎世银行金库劫案的三条时间线：12 个月谋划、12 小时动手、12 天逃亡，FBI 探员与职业劫匪层层设局。
 
 ---
 
@@ -78,7 +80,8 @@ cinema-log/
     ├── MobLand/ # 黑帮领地：网页版 HTML、关系图 PNG、文字版
     ├── Silo/ # 末日地堡：网页版 HTML、关系图 PNG、文字版
     ├── Westworld/ # 西部世界：网页版 HTML、关系图 PNG、文字版
-    └── Cupertino/ # 库比蒂诺：网页版 HTML、关系图 PNG、文字版
+    ├── Cupertino/ # 库比蒂诺：网页版 HTML、关系图 PNG、文字版
+    └── 12-12-12/ # 12 12 12：网页版 HTML、关系图 PNG、文字版
 ```
 
 ## 新增一部剧

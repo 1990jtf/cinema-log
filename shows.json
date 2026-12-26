@@ -282,5 +282,21 @@
     "years": "2026–",
     "genres": [],
     "status": "追更中"
+  },
+  {
+    "added": "2026-12-26",
+    "characters": 24,
+    "desc": "苏黎世银行金库劫案的三条时间线：12 个月谋划、12 小时动手、12 天逃亡，FBI 探员与职业劫匪层层设局。",
+    "html_file": "12-12-12人物关系图.html",
+    "id": "12-12-12",
+    "platform": "Apple TV+",
+    "png_file": "12-12-12-relationship.png",
+    "seasons": "1 季",
+    "text_file": "12-12-12-relationship-text.md",
+    "title_cn": "12 12 12",
+    "title_en": "12 12 12",
+    "years": "2026",
+    "genres": [],
+    "status": "已完结"
   }
 ]
