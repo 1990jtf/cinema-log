@@ -298,5 +298,26 @@
     "years": "2026",
     "genres": [],
     "status": "已完结"
+  },
+  {
+    "added": "2027-01-01",
+    "characters": 24,
+    "desc": "1987 年事故劈出两个世界，柏林地下通道两侧的对应者互为间谍与潜伏者，低级职员霍华德与另一个自己交换人生。",
+    "html_file": "相对宇宙人物关系图.html",
+    "id": "Counterpart",
+    "platform": "Starz",
+    "png_file": "counterpart-relationship.png",
+    "seasons": "2 季",
+    "text_file": "counterpart-relationship-text.md",
+    "title_cn": "相对宇宙",
+    "title_en": "Counterpart",
+    "years": "2017–2019",
+    "douban": 8.5,
+    "genres": [
+      "剧情",
+      "科幻",
+      "惊悚"
+    ],
+    "status": "已完结"
   }
 ]

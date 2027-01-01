@@ -6,7 +6,7 @@
 
 | 📺 剧集 | 👥 人物 | 🗓️ 跨度 |
 | --- | --- | --- |
-| **15 部** | **358 位** | 2011–2026 |
+| **16 部** | **382 位** | 2011–2027 |
 
 ---
 
@@ -29,6 +29,7 @@
 | <img src="cover/westworld.jpg" width="54" alt="西部世界"> | **西部世界** · Westworld<br>★ 8.9 | HBO | 2016–2022 | 4 季 · 已完结 | 25 | [网页版](archive/Westworld/%E8%A5%BF%E9%83%A8%E4%B8%96%E7%95%8C%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE.html) · [长图](archive/Westworld/westworld-relationship.png) · [文字版](archive/Westworld/westworld-relationship-text.md) |
 | <img src="cover/cupertino.jpg" width="54" alt="库比蒂诺"> | **库比蒂诺** · Cupertino<br>★ — | Paramount+ | 2026– | 已播 1 季 · 追更中 | 22 | [网页版](archive/Cupertino/%E5%BA%93%E6%AF%94%E8%92%82%E8%AF%BA%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE.html) · [长图](archive/Cupertino/cupertino-relationship.png) · [文字版](archive/Cupertino/cupertino-relationship-text.md) |
 | <img src="cover/12-12-12.jpg" width="54" alt="12 12 12"> | **12 12 12** · 12 12 12<br>★ — | Apple TV+ | 2026 | 1 季 · 已完结 | 24 | [网页版](archive/12-12-12/12-12-12%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE.html) · [长图](archive/12-12-12/12-12-12-relationship.png) · [文字版](archive/12-12-12/12-12-12-relationship-text.md) |
+| <img src="cover/counterpart.jpg" width="54" alt="相对宇宙"> | **相对宇宙** · Counterpart<br>★ 8.5 | Starz | 2017–2019 | 2 季 · 已完结 | 24 | [网页版](archive/Counterpart/%E7%9B%B8%E5%AF%B9%E5%AE%87%E5%AE%99%E4%BA%BA%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE.html) · [长图](archive/Counterpart/counterpart-relationship.png) · [文字版](archive/Counterpart/counterpart-relationship-text.md) |
 
 > 豆瓣评分为第一季评分（豆瓣按季打分，无整部剧总分）。
 
@@ -51,6 +52,7 @@
 - **西部世界**（剧情 / 科幻 / 西部） — 仿生接待员在西部主题乐园反复扮演同一角色，直到被抹掉的记忆开始回来。
 - **库比蒂诺**（） — 被科技公司开除的两位律师合开律所，接下 AI 的案子：有自我意识的 Bo 想起诉自己的创造者。
 - **12 12 12**（） — 苏黎世银行金库劫案的三条时间线：12 个月谋划、12 小时动手、12 天逃亡，FBI 探员与职业劫匪层层设局。
+- **相对宇宙**（剧情 / 科幻 / 惊悚） — 1987 年事故劈出两个世界，柏林地下通道两侧的对应者互为间谍与潜伏者，低级职员霍华德与另一个自己交换人生。
 
 ---
 
@@ -81,7 +83,8 @@ cinema-log/
     ├── Silo/ # 末日地堡：网页版 HTML、关系图 PNG、文字版
     ├── Westworld/ # 西部世界：网页版 HTML、关系图 PNG、文字版
     ├── Cupertino/ # 库比蒂诺：网页版 HTML、关系图 PNG、文字版
-    └── 12-12-12/ # 12 12 12：网页版 HTML、关系图 PNG、文字版
+    ├── 12-12-12/ # 12 12 12：网页版 HTML、关系图 PNG、文字版
+    └── Counterpart/ # 相对宇宙：网页版 HTML、关系图 PNG、文字版
 ```
 
 ## 新增一部剧
